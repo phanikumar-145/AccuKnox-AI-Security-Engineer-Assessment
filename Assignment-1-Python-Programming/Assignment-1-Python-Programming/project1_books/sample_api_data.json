@@ -1,0 +1,17 @@
+[
+  {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "publication_year": 1937
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "publication_year": 1813
+  },
+  {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "publication_year": 1958
+  }
+]
