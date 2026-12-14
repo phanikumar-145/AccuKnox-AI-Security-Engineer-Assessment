@@ -1,0 +1,15 @@
+flowchart TD
+    U[User] --> UP[Upload PDF in Streamlit]
+    UP --> LOAD[Extract PDF text with PyPDFLoader]
+    LOAD --> SPLIT[Split text into chunks]
+    SPLIT --> EMB[Generate chunk embeddings]
+    EMB --> IDX[(FAISS vector index)]
+    U --> Q[Enter question in Streamlit]
+    Q --> QE[Generate question embedding]
+    QE --> SEARCH[Search for similar chunks]
+    IDX --> SEARCH
+    SEARCH --> PROMPT[Combine retrieved context and question]
+    Q --> PROMPT
+    PROMPT --> LLM[Generate answer using Groq LLM API]
+    LLM --> SHOW[Display answer in Streamlit]
+    SHOW --> U
