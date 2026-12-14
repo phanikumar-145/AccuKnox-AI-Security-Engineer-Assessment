@@ -1,0 +1,12 @@
+flowchart TD
+    U[User] --> UI[User interface]
+    UI --> API[Backend API and authentication]
+    API --> Q[Validate and process query]
+    Q --> P[Construct prompt]
+    MEM[(Conversation storage)] --> P
+    P --> LLM[LLM provider or local model]
+    LLM --> V[Validate response]
+    V --> UI
+    V --> MEM
+    API --> MON[Monitoring and audit logs]
+    V --> MON
